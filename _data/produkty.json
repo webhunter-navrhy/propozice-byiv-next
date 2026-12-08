@@ -47,7 +47,11 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 1
+  "poradi": 1,
+  "barvy": [
+   "bílá",
+   "růžová"
+  ]
  },
  {
   "slug": "tricko-imperial-s-potiskem-zeny-cernobile-foto",
