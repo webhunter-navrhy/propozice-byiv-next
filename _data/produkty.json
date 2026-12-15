@@ -19,7 +19,10 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 0
+  "poradi": 0,
+  "barvy": [
+   "černá"
+  ]
  },
  {
   "slug": "bodyslim-halenka-peplum",
