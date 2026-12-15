@@ -161,8 +161,9 @@ def _match(s, a):
 def rady():
     pg = Page('rady')
     on_page = set(re.findall(r'<div class="rada" id="[^"]*">.*?<b>([^<]+)</b>', ''.join(pg.parts[0::2])))
-    XBP = [r for r in XB if r['nazev'] in on_page and r['pocet'] > 0]
+    XBP = [r for r in XB if r['nazev'] in on_page]  # 15. 12. 2026: i rady bez zbozi (klientka promazala produkty)
     def line(r):
+        if not r['pocet']: return 'připravujeme', 'brzy v nabídce'
         pc = kc(r['cenaOd']) if r['cenaOd'] == r['cenaDo'] else f'{kc(r["cenaOd"])} – {kc(r["cenaDo"])}'
         return pl(r['pocet'], 'model', 'modely', 'modelů'), pc
     ph = re.compile(r'(<span class="tnum">)[^<]*?<!-- --> ·<!-- --> <!-- -->[^<]*(</span>)')
