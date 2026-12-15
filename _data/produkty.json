@@ -1769,82 +1769,6 @@
   "poradi": 56
  },
  {
-  "slug": "gumicka-do-vlasu-logotrend-velur",
-  "nazev": "Gumička do vlasů Logotrend velur",
-  "cena": 190,
-  "puvodni": null,
-  "kategorie": "doplnky",
-  "rada": "Logotrend",
-  "velikosti": [
-   "UNI"
-  ],
-  "material": null,
-  "popis": [
-   "Gumička do vlasů z kolekce LOGOTREND VELUR."
-  ],
-  "fotky": [
-   "gumicka-do-vlasu-logotrend-velur-1.jpg"
-  ],
-  "novinka": false,
-  "vyprodej": false,
-  "vyprodano": false,
-  "poradi": 57
- },
- {
-  "slug": "ponozky-logotrend-by-iv-bile",
-  "nazev": "Ponožky Logotrend by iv – bílé",
-  "cena": 390,
-  "puvodni": null,
-  "kategorie": "doplnky",
-  "rada": "Logotrend",
-  "velikosti": [
-   "35-38",
-   "39-42",
-   "43-46"
-  ],
-  "material": null,
-  "popis": [
-   "Ponožky z kolekce LOGOTREND s logem BY IV.",
-   "Velmi příjemný, elastický materiál."
-  ],
-  "fotky": [
-   "ponozky-logotrend-by-iv-bile-1.jpg",
-   "ponozky-logotrend-by-iv-bile-2.jpg",
-   "ponozky-logotrend-by-iv-bile-3.jpg",
-   "ponozky-logotrend-by-iv-bile-4.jpg"
-  ],
-  "novinka": false,
-  "vyprodej": false,
-  "vyprodano": false,
-  "poradi": 58
- },
- {
-  "slug": "ponozky-logotrend-s-autorskym-napisem-bile",
-  "nazev": "Ponožky Logotrend s autorským nápisem – bílé",
-  "cena": 390,
-  "puvodni": null,
-  "kategorie": "doplnky",
-  "rada": "Logotrend",
-  "velikosti": [
-   "35-38",
-   "39-42",
-   "43-46"
-  ],
-  "material": null,
-  "popis": [
-   "Ponožky z kolekce LOGOTREND s autorským nápisem.",
-   "Velmi příjemný, elastický materiál."
-  ],
-  "fotky": [
-   "ponozky-logotrend-s-autorskym-napisem-bile-1.jpg",
-   "ponozky-logotrend-s-autorskym-napisem-bile-2.jpg"
-  ],
-  "novinka": false,
-  "vyprodej": false,
-  "vyprodano": false,
-  "poradi": 59
- },
- {
   "slug": "kabelka-zelena",
   "nazev": "Kabelka – zelená",
   "cena": 1295,
@@ -1866,7 +1790,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 60
+  "poradi": 57
  },
  {
   "slug": "kopie-z-kabelka-fuksia",
@@ -1890,48 +1814,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 61
- },
- {
-  "slug": "organizer-do-kabelky",
-  "nazev": "Organizér do kabelky",
-  "cena": 1490,
-  "puvodni": null,
-  "kategorie": "doplnky",
-  "rada": null,
-  "velikosti": [],
-  "material": null,
-  "popis": [
-   "Velmi praktický organizér do kabelky, který má zip a několik kapsiček na různé věci, které my ženy potřebujeme každý den :-)",
-   "Organizér je ušitý z omyvatelného materiálu."
-  ],
-  "fotky": [
-   "organizer-do-kabelky-1.jpg",
-   "organizer-do-kabelky-2.jpg",
-   "organizer-do-kabelky-3.jpg"
-  ],
-  "novinka": false,
-  "vyprodej": false,
-  "vyprodano": false,
-  "poradi": 62
- },
- {
-  "slug": "plysova-kabelka",
-  "nazev": "Plyšová kabelka",
-  "cena": 2900,
-  "puvodni": null,
-  "kategorie": "doplnky",
-  "rada": null,
-  "velikosti": [],
-  "material": null,
-  "popis": [],
-  "fotky": [
-   "plysova-kabelka-1.jpg"
-  ],
-  "novinka": false,
-  "vyprodej": false,
-  "vyprodano": false,
-  "poradi": 63
+  "poradi": 58
  },
  {
   "slug": "klobouk-zeleny",
@@ -1954,7 +1837,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 64
+  "poradi": 59
  },
  {
   "slug": "kopie-z-klobouk-fuksia",
@@ -1977,7 +1860,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 65
+  "poradi": 60
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-modra",
@@ -1999,7 +1882,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 66
+  "poradi": 61
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-bila",
@@ -2021,7 +1904,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 67
+  "poradi": 62
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-cerna",
@@ -2044,7 +1927,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 68
+  "poradi": 63
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-zelena",
@@ -2066,7 +1949,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 69
+  "poradi": 64
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-bezova",
@@ -2089,7 +1972,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 70
+  "poradi": 65
  },
  {
   "slug": "kabat-beranek-zeleny1",
@@ -2114,7 +1997,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 71
+  "poradi": 66
  },
  {
   "slug": "kabat-beranek-zeleny",
@@ -2140,7 +2023,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 72
+  "poradi": 67
  },
  {
   "slug": "kabat-princess-royal-blue",
@@ -2171,7 +2054,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 73
+  "poradi": 68
  },
  {
   "slug": "vesta-princess-cerna",
@@ -2203,7 +2086,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 74
+  "poradi": 69
  },
  {
   "slug": "vesta-princess-cokoladova",
@@ -2235,7 +2118,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 75
+  "poradi": 70
  },
  {
   "slug": "leginy-anticamel-tessuti-predprodej-na-objednavku",
@@ -2266,7 +2149,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 76
+  "poradi": 71
  },
  {
   "slug": "leginy-sponovky-tessuti1",
@@ -2295,7 +2178,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 77
+  "poradi": 72
  },
  {
   "slug": "bodyslim-leginy-s-prositim-stribrna1",
@@ -2322,7 +2205,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 78
+  "poradi": 73
  },
  {
   "slug": "bodyslim-leginy-s-narasenim-modra1",
@@ -2348,7 +2231,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 79
+  "poradi": 74
  },
  {
   "slug": "panska-mikina-scuba-cerna",
@@ -2375,7 +2258,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 80
+  "poradi": 75
  },
  {
   "slug": "panska-mikina-kardigan-scuba-cerna",
@@ -2401,7 +2284,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 81
+  "poradi": 76
  },
  {
   "slug": "panska-mikina-scuba-cerna1",
@@ -2430,7 +2313,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 82
+  "poradi": 77
  },
  {
   "slug": "panska-mikina-kardigan-scuba-zelena",
@@ -2457,7 +2340,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 83
+  "poradi": 78
  },
  {
   "slug": "panska-mikina-scuba-bezova",
@@ -2485,7 +2368,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 84
+  "poradi": 79
  },
  {
   "slug": "panska-mikina-kardigan-scuba-bezova",
@@ -2513,7 +2396,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 85
+  "poradi": 80
  },
  {
   "slug": "mikina-scuba-cervena",
@@ -2541,7 +2424,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 86
+  "poradi": 81
  },
  {
   "slug": "mikina-scuba-cervena1",
@@ -2569,7 +2452,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 87
+  "poradi": 82
  },
  {
   "slug": "mikina-scuba-bila",
@@ -2597,7 +2480,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 88
+  "poradi": 83
  },
  {
   "slug": "overal-scuba-cerny",
@@ -2626,7 +2509,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 89
+  "poradi": 84
  },
  {
   "slug": "overal-scuba-bily",
@@ -2655,7 +2538,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 90
+  "poradi": 85
  },
  {
   "slug": "overal-scuba-cervene",
@@ -2684,7 +2567,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 91
+  "poradi": 86
  },
  {
   "slug": "overal-scuba-taupe",
@@ -2713,7 +2596,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 92
+  "poradi": 87
  },
  {
   "slug": "panske-teplaky-scuba-cerne",
@@ -2738,7 +2621,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 93
+  "poradi": 88
  },
  {
   "slug": "panske-kalhoty-scuba-cerne",
@@ -2766,7 +2649,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 94
+  "poradi": 89
  },
  {
   "slug": "panske-teplaky-scuba-zelene",
@@ -2794,7 +2677,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 95
+  "poradi": 90
  },
  {
   "slug": "panske-kalhoty-scuba-zelene",
@@ -2821,7 +2704,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 96
+  "poradi": 91
  },
  {
   "slug": "panske-teplaky-scuba-bezove",
@@ -2848,7 +2731,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 97
+  "poradi": 92
  },
  {
   "slug": "panske-kalhoty-scuba-bezove",
@@ -2877,7 +2760,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 98
+  "poradi": 93
  },
  {
   "slug": "body-na-zip-tessuti1",
@@ -2905,7 +2788,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 99
+  "poradi": 94
  },
  {
   "slug": "halenka-s-hranatym-vystrihem-tessuti",
@@ -2932,7 +2815,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 100
+  "poradi": 95
  },
  {
   "slug": "halenka-s-balonovym-rukavem-tessuti1",
@@ -2961,7 +2844,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 101
+  "poradi": 96
  },
  {
   "slug": "top-s-prustrihem-tessuti",
@@ -2984,7 +2867,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 102
+  "poradi": 97
  },
  {
   "slug": "tilko-tessuti",
@@ -3007,7 +2890,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 103
+  "poradi": 98
  },
  {
   "slug": "vesta-princess-ivory",
@@ -3038,7 +2921,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 104
+  "poradi": 99
  },
  {
   "slug": "kabat-princess-royal-blue1",
@@ -3069,7 +2952,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 105
+  "poradi": 100
  },
  {
   "slug": "kabat-princess-ivory",
@@ -3100,7 +2983,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 106
+  "poradi": 101
  },
  {
   "slug": "kratasy-biker-cerne",
@@ -3124,7 +3007,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 107
+  "poradi": 102
  },
  {
   "slug": "kratasy-chanel-ruzove",
@@ -3154,7 +3037,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 108
+  "poradi": 103
  },
  {
   "slug": "kratasy-chanel-bile",
@@ -3184,7 +3067,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 109
+  "poradi": 104
  },
  {
   "slug": "kratasy-scuba-bile",
@@ -3212,7 +3095,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 110
+  "poradi": 105
  },
  {
   "slug": "kratasy-scuba-cervene",
@@ -3240,7 +3123,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 111
+  "poradi": 106
  },
  {
   "slug": "kratasy-scuba-taupe",
@@ -3268,7 +3151,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 112
+  "poradi": 107
  },
  {
   "slug": "leginy-sponovky-tessuti",
@@ -3293,7 +3176,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 113
+  "poradi": 108
  },
  {
   "slug": "leginy-prekrizene-tessuti",
@@ -3317,7 +3200,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 114
+  "poradi": 109
  },
  {
   "slug": "sako-chanel-ruzove",
@@ -3348,7 +3231,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 115
+  "poradi": 110
  },
  {
   "slug": "kopie-z-sako-chanel-bile",
@@ -3379,7 +3262,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 116
+  "poradi": 111
  },
  {
   "slug": "kabatkove-sako-chanel-s-kapsickou-bile",
@@ -3409,7 +3292,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 117
+  "poradi": 112
  },
  {
   "slug": "sako-scuba-bile",
@@ -3437,7 +3320,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 118
+  "poradi": 113
  },
  {
   "slug": "sako-scuba-cervene",
@@ -3465,7 +3348,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 119
+  "poradi": 114
  },
  {
   "slug": "sako-scuba-taupe",
@@ -3493,7 +3376,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 120
+  "poradi": 115
  },
  {
   "slug": "kalhoto-teplaky-scuba-taupe",
@@ -3521,7 +3404,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 121
+  "poradi": 116
  },
  {
   "slug": "kalhoto-teplaky-scuba-bile1",
@@ -3549,7 +3432,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 122
+  "poradi": 117
  },
  {
   "slug": "bodyslim-tilko-stribrna11",
@@ -3579,7 +3462,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 123
+  "poradi": 118
  },
  {
   "slug": "bodyslim-top-s-nabiranym-rukavem-stribrna11",
@@ -3608,7 +3491,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 124
+  "poradi": 119
  },
  {
   "slug": "bodyslim-body-bronz11",
@@ -3638,7 +3521,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 125
+  "poradi": 120
  },
  {
   "slug": "body-na-zip-tessuti",
@@ -3667,7 +3550,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 126
+  "poradi": 121
  },
  {
   "slug": "halenka-rolak-s-krajkou-tessuti",
@@ -3697,7 +3580,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 127
+  "poradi": 122
  },
  {
   "slug": "halenka-s-krajkou-tessuti",
@@ -3727,7 +3610,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 128
+  "poradi": 123
  },
  {
   "slug": "halenka-s-prustrihem-tessuti",
@@ -3757,7 +3640,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 129
+  "poradi": 124
  },
  {
   "slug": "halenka-s-balonovym-rukavem-tessuti",
@@ -3786,7 +3669,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 130
+  "poradi": 125
  },
  {
   "slug": "halenka-se-sitkou-tessuti",
@@ -3816,7 +3699,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 131
+  "poradi": 126
  },
  {
   "slug": "cepice-scuba-taupe",
@@ -3841,7 +3724,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 132
+  "poradi": 127
  },
  {
   "slug": "cepice-scuba-cervena",
@@ -3866,7 +3749,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 133
+  "poradi": 128
  },
  {
   "slug": "cepice-scuba-bila",
@@ -3891,7 +3774,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 134
+  "poradi": 129
  },
  {
   "slug": "rukavnik-tessuti",
@@ -3919,7 +3802,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 135
+  "poradi": 130
  },
  {
   "slug": "cepice-scuba-cerna",
@@ -3942,7 +3825,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 136
+  "poradi": 131
  },
  {
   "slug": "ksilt-by-iv-logotrend-cerny",
@@ -3964,7 +3847,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 137
+  "poradi": 132
  },
  {
   "slug": "ksilt-by-iv-logotrend-seda",
@@ -3987,7 +3870,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 138
+  "poradi": 133
  },
  {
   "slug": "ksilt-by-iv-logotrend-se-sitkou-cerna",
@@ -4010,7 +3893,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 139
+  "poradi": 134
  },
  {
   "slug": "ksilt-by-iv-logotrend-se-sitkou-bila",
@@ -4033,6 +3916,6 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 140
+  "poradi": 135
  }
 ]
