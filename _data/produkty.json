@@ -664,9 +664,9 @@
    "img/uploads/2026-12/luxusni-kozisek-imperial-pink-6tm4m0.webp",
    "img/uploads/2026-12/luxusni-kozisek-imperial-pink-wvxblp.webp"
   ],
-  "novinka": true,
+  "novinka": false,
   "vyprodej": false,
-  "vyprodano": false,
+  "vyprodano": true,
   "poradi": 23,
   "barvy": [
    "růžová"
