@@ -931,7 +931,7 @@
   ],
   "novinka": true,
   "vyprodej": false,
-  "vyprodano": false,
+  "vyprodano": true,
   "poradi": 33,
   "barvy": [
    "bílá",
