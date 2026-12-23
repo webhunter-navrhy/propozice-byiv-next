@@ -893,7 +893,6 @@
   "kategorie": "imperial",
   "rada": null,
   "velikosti": [
-   "S",
    "M"
   ],
   "material": "",
@@ -905,7 +904,7 @@
   ],
   "novinka": true,
   "vyprodej": false,
-  "vyprodano": true,
+  "vyprodano": false,
   "poradi": 32,
   "barvy": [
    "černá",
