@@ -181,6 +181,11 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://byiv.cz/produkt/vlneny-kabat-s-kapsami/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://byiv.cz/produkt/kabat-beranek-zeleny-2/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
