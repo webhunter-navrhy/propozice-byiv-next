@@ -2322,15 +2322,16 @@
    "Je možné přikoupit i organizér se zipem."
   ],
   "fotky": [
-   "kopie-z-kabelka-fuksia-1.jpg",
-   "kopie-z-kabelka-fuksia-2.jpg",
-   "kopie-z-kabelka-fuksia-3.jpg",
-   "kopie-z-kabelka-fuksia-4.jpg"
+   "img/uploads/2026-12/kopie-z-kabelka-fuksia-5fk3zo.webp",
+   "img/uploads/2026-12/kopie-z-kabelka-fuksia-hetuhd.webp"
   ],
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 78
+  "poradi": 78,
+  "barvy": [
+   "fuxia"
+  ]
  },
  {
   "slug": "klobouk-zeleny",
