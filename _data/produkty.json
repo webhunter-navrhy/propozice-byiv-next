@@ -905,7 +905,7 @@
   ],
   "novinka": true,
   "vyprodej": false,
-  "vyprodano": false,
+  "vyprodano": true,
   "poradi": 32,
   "barvy": [
    "černá",
