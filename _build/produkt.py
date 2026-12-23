@@ -48,7 +48,7 @@ def kat_info(y2, slug):
 def ld_json(p, katnazev):
     o = {"@context": "https://schema.org", "@type": "Product", "name": p['nazev'],
          "image": [f'https://byiv.cz/images/produkty/{f}' for f in p['fotky']],
-         "description": (' '.join(l[2:] if l.startswith('• ') else l for l in p['popis'] if not l.startswith('Fotografie jsou seřazené'))) or 'Dámský model značky by IV, šitý v české dílně.', "brand": {"@type": "Brand", "name": "by IV"},
+         "description": (' '.join(l[2:] if l.startswith('• ') else l for l in p['popis'] if not l.startswith('Fotografie jsou seřazené'))) or ('Model italské značky Imperial.' if p['kategorie'] == 'imperial' else 'Dámský model značky by IV, šitý v české dílně.'), "brand": {"@type": "Brand", "name": "by IV"},
          **({"material": p['material']} if p['material'] else {}), "category": katnazev,
          "offers": {"@type": "Offer", "price": p['cena'], "priceCurrency": "CZK",
                     "availability": "https://schema.org/OutOfStock" if p['vyprodano'] else "https://schema.org/InStock",
@@ -56,8 +56,9 @@ def ld_json(p, katnazev):
     return dumps(o)
 
 def meta_desc(p):
+    imp = p['kategorie'] == 'imperial'
     v = (' Velikosti ' + ', '.join(p['velikosti']) + '.') if p['velikosti'] else ' Velikosti jedna velikost.'
-    return (f'{p["popis"][0] if p["popis"] else "Dámský model značky by IV, šitý v české dílně."}{v} Cena {p["cena"]} Kč. Šito v české dílně, chybějící velikost ušijeme do 14 pracovních dnů.')
+    return (f'{p["popis"][0] if p["popis"] else ("Model italské značky Imperial." if imp else "Dámský model značky by IV, šitý v české dílně.")}{v} Cena {p["cena"]} Kč.' + (' Italská značka Imperial z butiku ve Zlíně.' if imp else ' Šito v české dílně, chybějící velikost ušijeme do 14 pracovních dnů.'))
 
 def row9_tree(p, E, F, y2):
     ep = E[p['slug']]
@@ -124,14 +125,16 @@ def detail_html(p):
     h += '<div style="display:flex;gap:var(--sp-3);margin-top:var(--sp-5);flex-wrap:wrap">'
     h += f'<button type="button" class="btn btn--primar"{" disabled=\"\"" if p["vyprodano"] else ""}>{"Momentálně vyprodáno" if p["vyprodano"] else "Přidat do košíku"}</button><a class="btn btn--obrys" href="/kosik/">Přejít do košíku</a></div>'
     h += f'<button type="button" class="btn btn--dotaz">{SVG_MSG}Dotaz na tento produkt</button>'
-    h += f'<div class="info-pruh">{SVG_CUT}<span>Nemáme vaši velikost skladem? Ušijeme ji na zakázku — doba ušití je obvykle 14 pracovních dnů. Délku i šířku umíme upravit na míru, stačí napsat do poznámky k objednávce. <b>Šití na míru: platba předem.</b></span></div>'
+    if p['kategorie'] != 'imperial':  # Imperial je italská značka, na míru se nešije (klientka 23. 12. 2026)
+        h += f'<div class="info-pruh">{SVG_CUT}<span>Nemáme vaši velikost skladem? Ušijeme ji na zakázku — doba ušití je obvykle 14 pracovních dnů. Délku i šířku umíme upravit na míru, stačí napsat do poznámky k objednávce. <b>Šití na míru: platba předem.</b></span></div>'
     if p['popis']:
         h += '<div class="detail__popis" style="margin-top:var(--sp-6)">' + ''.join(f'<p>{e(l)}</p>' for l in p['popis']) + '</div>'
     h += f'<table class="parametry"><caption class="sr-skryty">Parametry modelu <!-- -->{e(p["nazev"])}</caption><tbody>'
     if p['material']: h += f'<tr><th scope="row">Materiál</th><td>{e(_re.sub(r"(\d)\s*%", lambda m: m.group(1)+NB+"%", p["material"]))}</td></tr>'
     if p['rada']: h += f'<tr><th scope="row">Materiálová řada</th><td>{e(p["rada"])}</td></tr>'
     h += f'<tr><th scope="row">Dostupné velikosti</th><td>{e(" · ".join(p["velikosti"]) if p["velikosti"] else "Jedna velikost")}</td></tr>'
-    h += '<tr><th scope="row">Výroba</th><td>Šito v české dílně</td></tr></tbody></table>'
+    if p['kategorie'] != 'imperial': h += '<tr><th scope="row">Výroba</th><td>Šito v české dílně</td></tr>'
+    h += '</tbody></table>'
     h += f'<div class="info-pruh" style="background:var(--brand-soft)">{SVG_TRUCK}<span>Doprava po ČR od 99 Kč, nad <!-- -->{kc(3000)}<!-- --> zdarma. Osobní odběr v butiku ve Zlíně je vždy zdarma.</span></div>'
     return h + '</div></div>'
 
