@@ -2297,15 +2297,16 @@
    "Je možné přikoupit i organizér se zipem."
   ],
   "fotky": [
-   "kabelka-zelena-1.jpg",
-   "kabelka-zelena-2.jpg",
-   "kabelka-zelena-3.jpg",
-   "kabelka-zelena-4.jpg"
+   "img/uploads/2026-12/kabelka-zelena-juwyll.webp",
+   "img/uploads/2026-12/kabelka-zelena-w1itwp.webp"
   ],
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 77
+  "poradi": 77,
+  "barvy": [
+   "zelená"
+  ]
  },
  {
   "slug": "kopie-z-kabelka-fuksia",
