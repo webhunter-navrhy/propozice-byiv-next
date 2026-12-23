@@ -2346,15 +2346,16 @@
    "Dámský klobouček s logem BY IV s podšívkou."
   ],
   "fotky": [
-   "klobouk-zeleny-1.jpg",
-   "klobouk-zeleny-2.jpg",
-   "klobouk-zeleny-3.jpg",
-   "klobouk-zeleny-4.jpg"
+   "img/uploads/2026-12/klobouk-zeleny-rna7h4.webp",
+   "img/uploads/2026-12/klobouk-zeleny-ogq5ln.webp"
   ],
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 79
+  "poradi": 79,
+  "barvy": [
+   "zelená"
+  ]
  },
  {
   "slug": "kopie-z-klobouk-fuksia",
