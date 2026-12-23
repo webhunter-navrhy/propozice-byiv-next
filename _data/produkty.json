@@ -4451,15 +4451,19 @@
   ],
   "material": null,
   "popis": [
-   "Kšilt se síťkou a 3D logem BY IV z kolekce LOGOTREND"
+   "Kšilt se síťkou a 3D logem BY IV z kolekce LOGOTREND."
   ],
   "fotky": [
-   "ksilt-by-iv-logotrend-se-sitkou-bila-1.jpg",
-   "ksilt-by-iv-logotrend-se-sitkou-bila-2.jpg"
+   "img/uploads/2026-12/ksilt-by-iv-logotrend-se-sitkou-bily-ko2dc0.webp",
+   "img/uploads/2026-12/ksilt-by-iv-logotrend-se-sitkou-bily-tlbygm.webp",
+   "img/uploads/2026-12/ksilt-by-iv-logotrend-se-sitkou-bily-t1jigf.webp"
   ],
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 156
+  "poradi": 156,
+  "barvy": [
+   "bílá"
+  ]
  }
 ]
