@@ -2370,15 +2370,16 @@
    "Dámský klobouček s logem BY IV s podšívkou."
   ],
   "fotky": [
-   "kopie-z-klobouk-fuksia-1.jpg",
-   "kopie-z-klobouk-fuksia-2.jpg",
-   "kopie-z-klobouk-fuksia-3.jpg",
-   "kopie-z-klobouk-fuksia-4.jpg"
+   "img/uploads/2026-12/klobouk-fuksia-m05xbr.webp",
+   "img/uploads/2026-12/klobouk-fuksia-0uc48y.webp"
   ],
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 80
+  "poradi": 80,
+  "barvy": [
+   "fuxia"
+  ]
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-modra",
