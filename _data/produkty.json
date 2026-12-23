@@ -1,5 +1,32 @@
 [
  {
+  "slug": "halenka-s-nabiranym-rukavem-z-zebroviny",
+  "nazev": "HALENKA S NABÍRANÝM RUKÁVEM Z ŽEBROVINY",
+  "cena": 2150,
+  "puvodni": null,
+  "kategorie": "topy-halenky",
+  "rada": null,
+  "velikosti": [],
+  "material": "95% polyester, 5% elastan ",
+  "popis": [
+   "Dámský top ve střihu peplum, který má mírně nabírané rukávy a krásně lichotí ženské postavě."
+  ],
+  "fotky": [
+   "img/uploads/2026-12/halenka-s-nabiranym-rukavem-z-zebroviny-nu5y1c.webp",
+   "img/uploads/2026-12/halenka-s-nabiranym-rukavem-z-zebroviny-y2s4cx.webp",
+   "img/uploads/2026-12/halenka-s-nabiranym-rukavem-z-zebroviny-l8xm2c.webp",
+   "img/uploads/2026-12/halenka-s-nabiranym-rukavem-z-zebroviny-21gxok.webp",
+   "img/uploads/2026-12/halenka-s-nabiranym-rukavem-z-zebroviny-jx37l6.webp"
+  ],
+  "novinka": true,
+  "vyprodej": false,
+  "vyprodano": false,
+  "poradi": 0,
+  "barvy": [
+   "černá"
+  ]
+ },
+ {
   "slug": "halenka-s-balonovym-rukavem-z-zebroviny",
   "nazev": "HALENKA S BALÓNOVÝM RUKÁVEM Z ŽEBROVINY",
   "cena": 2150,
@@ -17,7 +44,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 0,
+  "poradi": 1,
   "barvy": [
    "černá"
   ]
@@ -42,7 +69,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 1,
+  "poradi": 2,
   "barvy": [
    "černá"
   ]
@@ -69,7 +96,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 2,
+  "poradi": 3,
   "barvy": [
    "černá"
   ]
@@ -94,7 +121,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 3,
+  "poradi": 4,
   "barvy": [
    "černá",
    "béžová"
@@ -120,7 +147,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 4
+  "poradi": 5
  },
  {
   "slug": "bodyslim-halenka-peplum-se-zvonovym-rukavkem-stylu-burberry-sustakovy-",
@@ -144,7 +171,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 5,
+  "poradi": 6,
   "barvy": [
    "černá",
    "béžová"
@@ -170,7 +197,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 6,
+  "poradi": 7,
   "barvy": [
    "černá"
   ]
@@ -198,7 +225,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 7,
+  "poradi": 8,
   "barvy": [
    "černá"
   ]
@@ -225,7 +252,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 8,
+  "poradi": 9,
   "barvy": [
    "černá"
   ]
@@ -252,7 +279,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 9,
+  "poradi": 10,
   "barvy": [
    "černá"
   ]
@@ -279,7 +306,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 10,
+  "poradi": 11,
   "barvy": [
    "černá"
   ]
@@ -304,7 +331,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 11,
+  "poradi": 12,
   "barvy": [
    "černá"
   ]
@@ -328,7 +355,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 12,
+  "poradi": 13,
   "barvy": [
    "černá"
   ]
@@ -352,7 +379,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 13,
+  "poradi": 14,
   "barvy": [
    "černá",
    "čokoládová",
@@ -399,7 +426,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 14,
+  "poradi": 15,
   "barvy": [
    "černá",
    "čokoládová",
@@ -427,7 +454,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 15,
+  "poradi": 16,
   "barvy": [
    "černá"
   ]
@@ -451,7 +478,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 16,
+  "poradi": 17,
   "barvy": [
    "černá"
   ]
@@ -477,7 +504,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 17,
+  "poradi": 18,
   "barvy": [
    "černá"
   ]
@@ -510,7 +537,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 18,
+  "poradi": 19,
   "barvy": [
    "černá"
   ]
@@ -539,7 +566,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 19,
+  "poradi": 20,
   "barvy": [
    "černá"
   ]
@@ -570,7 +597,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 20,
+  "poradi": 21,
   "barvy": [
    "černá"
   ]
@@ -601,7 +628,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 21,
+  "poradi": 22,
   "barvy": [
    "černá"
   ]
@@ -633,7 +660,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 22,
+  "poradi": 23,
   "barvy": [
    "černá"
   ]
@@ -663,7 +690,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 23,
+  "poradi": 24,
   "barvy": [
    "růžová"
   ]
@@ -691,7 +718,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 24,
+  "poradi": 25,
   "barvy": [
    "červená"
   ]
@@ -719,7 +746,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 25,
+  "poradi": 26,
   "barvy": [
    "černá"
   ]
@@ -742,7 +769,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 26,
+  "poradi": 27,
   "barvy": [
    "šedá",
    "burgundy"
@@ -769,7 +796,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 27,
+  "poradi": 28,
   "barvy": [
    "béžová",
    "modrá"
@@ -797,7 +824,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 28,
+  "poradi": 29,
   "barvy": [
    "čokoládová"
   ]
@@ -824,7 +851,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 29,
+  "poradi": 30,
   "barvy": [
    "čokoládová"
   ]
@@ -851,7 +878,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 30,
+  "poradi": 31,
   "barvy": [
    "modrá"
   ]
@@ -876,7 +903,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 31,
+  "poradi": 32,
   "barvy": [
    "bílá",
    "béžová"
@@ -902,7 +929,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 32,
+  "poradi": 33,
   "barvy": [
    "červená",
    "bílá"
@@ -928,7 +955,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 33,
+  "poradi": 34,
   "barvy": [
    "černá",
    "bílá"
@@ -954,7 +981,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 34,
+  "poradi": 35,
   "barvy": [
    "bílá",
    "modrá"
@@ -982,7 +1009,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 35,
+  "poradi": 36,
   "barvy": [
    "bílá",
    "růžová"
@@ -1008,7 +1035,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 36,
+  "poradi": 37,
   "barvy": [
    "černá",
    "bílá"
@@ -1044,7 +1071,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 37,
+  "poradi": 38,
   "barvy": [
    "čokoládová",
    "bílá"
@@ -1076,7 +1103,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 38,
+  "poradi": 39,
   "barvy": [
    "černá"
   ]
@@ -1109,7 +1136,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 39,
+  "poradi": 40,
   "barvy": [
    "bílá"
   ]
@@ -1141,7 +1168,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 40,
+  "poradi": 41,
   "barvy": [
    "bílá"
   ]
@@ -1175,7 +1202,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 41,
+  "poradi": 42,
   "barvy": [
    "burgundy"
   ]
@@ -1207,7 +1234,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 42,
+  "poradi": 43,
   "barvy": [
    "burgundy"
   ]
@@ -1239,7 +1266,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 43,
+  "poradi": 44,
   "barvy": [
    "černá"
   ]
@@ -1271,7 +1298,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 44,
+  "poradi": 45,
   "barvy": [
    "černá"
   ]
@@ -1298,7 +1325,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 45,
+  "poradi": 46,
   "barvy": [
    "černá"
   ]
@@ -1325,7 +1352,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 46,
+  "poradi": 47,
   "barvy": [
    "černá"
   ]
@@ -1360,7 +1387,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 47,
+  "poradi": 48,
   "barvy": [
    "černá"
   ]
@@ -1386,7 +1413,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 48,
+  "poradi": 49,
   "barvy": [
    "černá"
   ]
@@ -1422,7 +1449,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 49,
+  "poradi": 50,
   "barvy": [
    "černá"
   ]
@@ -1447,7 +1474,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 50
+  "poradi": 51
  },
  {
   "slug": "kalhoty-z-odlehceneho-neoprenu",
@@ -1475,7 +1502,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 51
+  "poradi": 52
  },
  {
   "slug": "luxusne-padnouci-mikina-in-denim",
@@ -1501,7 +1528,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 52
+  "poradi": 53
  },
  {
   "slug": "mikina-peplum-na-zip",
@@ -1525,7 +1552,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 53
+  "poradi": 54
  },
  {
   "slug": "prilehava-sukne-ke-kolenum-z-pruzne-teplakoviny",
@@ -1555,7 +1582,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 54
+  "poradi": 55
  },
  {
   "slug": "lezerni-halenka-z-pruzne-teplakoviny",
@@ -1587,7 +1614,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 55
+  "poradi": 56
  },
  {
   "slug": "halenka-peplum-z-pruzne-teplakoviny",
@@ -1619,7 +1646,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 56
+  "poradi": 57
  },
  {
   "slug": "kimono-z-pruzne-teplakoviny",
@@ -1645,7 +1672,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 57
+  "poradi": 58
  },
  {
   "slug": "vypasovane-sako-z-pruzne-teplakoviny",
@@ -1682,7 +1709,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 58
+  "poradi": 59
  },
  {
   "slug": "kalhototeplaky-s-manzetou-a-puky-zestihlujici-pas",
@@ -1721,7 +1748,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 59
+  "poradi": 60
  },
  {
   "slug": "kalhoty-siroke-s-puky-a-kapsam-zestihlujici-pas",
@@ -1751,7 +1778,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 60
+  "poradi": 61
  },
  {
   "slug": "modra-denim-teplakovina-s-decentnim-leskem",
@@ -1779,7 +1806,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 61
+  "poradi": 62
  },
  {
   "slug": "overal-bodyslim-hladky-bez-rukavu",
@@ -1823,7 +1850,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 62,
+  "poradi": 63,
   "barvy": [
    "černá",
    "čokoládová",
@@ -1861,7 +1888,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 63
+  "poradi": 64
  },
  {
   "slug": "overal-tessuti-se-zipem",
@@ -1918,7 +1945,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 64
+  "poradi": 65
  },
  {
   "slug": "overal-bodyslim-s-rasenim",
@@ -1996,7 +2023,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 65
+  "poradi": 66
  },
  {
   "slug": "kabelka-zelena",
@@ -2020,7 +2047,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 66
+  "poradi": 67
  },
  {
   "slug": "kopie-z-kabelka-fuksia",
@@ -2044,7 +2071,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 67
+  "poradi": 68
  },
  {
   "slug": "klobouk-zeleny",
@@ -2067,7 +2094,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 68
+  "poradi": 69
  },
  {
   "slug": "kopie-z-klobouk-fuksia",
@@ -2090,7 +2117,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 69
+  "poradi": 70
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-modra",
@@ -2112,7 +2139,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 70
+  "poradi": 71
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-bila",
@@ -2134,7 +2161,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 71
+  "poradi": 72
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-cerna",
@@ -2157,7 +2184,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 72
+  "poradi": 73
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-zelena",
@@ -2179,7 +2206,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 73
+  "poradi": 74
  },
  {
   "slug": "cepice-s-logem-a-bambuli-s-pravou-kozesinou-bezova",
@@ -2202,7 +2229,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 74
+  "poradi": 75
  },
  {
   "slug": "kabat-beranek-zeleny1",
@@ -2227,7 +2254,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 75
+  "poradi": 76
  },
  {
   "slug": "kabat-beranek-zeleny",
@@ -2253,7 +2280,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 76
+  "poradi": 77
  },
  {
   "slug": "kabat-princess-royal-blue",
@@ -2284,7 +2311,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 77
+  "poradi": 78
  },
  {
   "slug": "vesta-princess-cerna",
@@ -2316,7 +2343,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 78
+  "poradi": 79
  },
  {
   "slug": "vesta-princess-cokoladova",
@@ -2348,7 +2375,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 79
+  "poradi": 80
  },
  {
   "slug": "leginy-anticamel-tessuti-predprodej-na-objednavku",
@@ -2379,7 +2406,7 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 80
+  "poradi": 81
  },
  {
   "slug": "leginy-sponovky-tessuti1",
@@ -2408,7 +2435,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 81
+  "poradi": 82
  },
  {
   "slug": "bodyslim-leginy-s-prositim-stribrna1",
@@ -2435,7 +2462,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 82
+  "poradi": 83
  },
  {
   "slug": "bodyslim-leginy-s-narasenim-modra1",
@@ -2461,7 +2488,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 83
+  "poradi": 84
  },
  {
   "slug": "panska-mikina-scuba-cerna",
@@ -2488,7 +2515,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 84
+  "poradi": 85
  },
  {
   "slug": "panska-mikina-kardigan-scuba-cerna",
@@ -2514,7 +2541,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 85
+  "poradi": 86
  },
  {
   "slug": "panska-mikina-scuba-cerna1",
@@ -2543,7 +2570,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 86
+  "poradi": 87
  },
  {
   "slug": "panska-mikina-kardigan-scuba-zelena",
@@ -2570,7 +2597,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 87
+  "poradi": 88
  },
  {
   "slug": "panska-mikina-scuba-bezova",
@@ -2598,7 +2625,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 88
+  "poradi": 89
  },
  {
   "slug": "panska-mikina-kardigan-scuba-bezova",
@@ -2626,7 +2653,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 89
+  "poradi": 90
  },
  {
   "slug": "mikina-scuba-cervena",
@@ -2654,7 +2681,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 90
+  "poradi": 91
  },
  {
   "slug": "mikina-scuba-cervena1",
@@ -2682,7 +2709,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 91
+  "poradi": 92
  },
  {
   "slug": "mikina-scuba-bila",
@@ -2710,7 +2737,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 92
+  "poradi": 93
  },
  {
   "slug": "overal-scuba-cerny",
@@ -2739,7 +2766,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 93
+  "poradi": 94
  },
  {
   "slug": "overal-scuba-bily",
@@ -2768,7 +2795,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 94
+  "poradi": 95
  },
  {
   "slug": "overal-scuba-cervene",
@@ -2797,7 +2824,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 95
+  "poradi": 96
  },
  {
   "slug": "overal-scuba-taupe",
@@ -2826,7 +2853,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 96
+  "poradi": 97
  },
  {
   "slug": "panske-teplaky-scuba-cerne",
@@ -2851,7 +2878,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 97
+  "poradi": 98
  },
  {
   "slug": "panske-kalhoty-scuba-cerne",
@@ -2879,7 +2906,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 98
+  "poradi": 99
  },
  {
   "slug": "panske-teplaky-scuba-zelene",
@@ -2907,7 +2934,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 99
+  "poradi": 100
  },
  {
   "slug": "panske-kalhoty-scuba-zelene",
@@ -2934,7 +2961,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 100
+  "poradi": 101
  },
  {
   "slug": "panske-teplaky-scuba-bezove",
@@ -2961,7 +2988,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 101
+  "poradi": 102
  },
  {
   "slug": "panske-kalhoty-scuba-bezove",
@@ -2990,7 +3017,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 102
+  "poradi": 103
  },
  {
   "slug": "body-na-zip-tessuti1",
@@ -3018,7 +3045,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 103
+  "poradi": 104
  },
  {
   "slug": "halenka-s-hranatym-vystrihem-tessuti",
@@ -3045,7 +3072,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 104
+  "poradi": 105
  },
  {
   "slug": "halenka-s-balonovym-rukavem-tessuti1",
@@ -3074,7 +3101,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 105
+  "poradi": 106
  },
  {
   "slug": "top-s-prustrihem-tessuti",
@@ -3097,7 +3124,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 106
+  "poradi": 107
  },
  {
   "slug": "tilko-tessuti",
@@ -3120,7 +3147,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 107
+  "poradi": 108
  },
  {
   "slug": "vesta-princess-ivory",
@@ -3151,7 +3178,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 108
+  "poradi": 109
  },
  {
   "slug": "kabat-princess-royal-blue1",
@@ -3182,7 +3209,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 109
+  "poradi": 110
  },
  {
   "slug": "kabat-princess-ivory",
@@ -3213,7 +3240,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 110
+  "poradi": 111
  },
  {
   "slug": "kratasy-biker-cerne",
@@ -3237,7 +3264,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 111
+  "poradi": 112
  },
  {
   "slug": "kratasy-chanel-ruzove",
@@ -3267,7 +3294,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 112
+  "poradi": 113
  },
  {
   "slug": "kratasy-chanel-bile",
@@ -3297,7 +3324,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 113
+  "poradi": 114
  },
  {
   "slug": "kratasy-scuba-bile",
@@ -3325,7 +3352,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 114
+  "poradi": 115
  },
  {
   "slug": "kratasy-scuba-cervene",
@@ -3353,7 +3380,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 115
+  "poradi": 116
  },
  {
   "slug": "kratasy-scuba-taupe",
@@ -3381,7 +3408,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 116
+  "poradi": 117
  },
  {
   "slug": "leginy-sponovky-tessuti",
@@ -3406,7 +3433,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 117
+  "poradi": 118
  },
  {
   "slug": "leginy-prekrizene-tessuti",
@@ -3430,7 +3457,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": true,
-  "poradi": 118
+  "poradi": 119
  },
  {
   "slug": "sako-chanel-ruzove",
@@ -3461,7 +3488,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 119
+  "poradi": 120
  },
  {
   "slug": "kopie-z-sako-chanel-bile",
@@ -3492,7 +3519,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 120
+  "poradi": 121
  },
  {
   "slug": "kabatkove-sako-chanel-s-kapsickou-bile",
@@ -3522,7 +3549,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 121
+  "poradi": 122
  },
  {
   "slug": "sako-scuba-bile",
@@ -3550,7 +3577,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 122
+  "poradi": 123
  },
  {
   "slug": "sako-scuba-cervene",
@@ -3578,7 +3605,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 123
+  "poradi": 124
  },
  {
   "slug": "sako-scuba-taupe",
@@ -3606,7 +3633,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 124
+  "poradi": 125
  },
  {
   "slug": "kalhoto-teplaky-scuba-taupe",
@@ -3634,7 +3661,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 125
+  "poradi": 126
  },
  {
   "slug": "kalhoto-teplaky-scuba-bile1",
@@ -3662,7 +3689,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 126
+  "poradi": 127
  },
  {
   "slug": "bodyslim-tilko-stribrna11",
@@ -3692,7 +3719,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 127
+  "poradi": 128
  },
  {
   "slug": "bodyslim-top-s-nabiranym-rukavem-stribrna11",
@@ -3721,7 +3748,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 128
+  "poradi": 129
  },
  {
   "slug": "bodyslim-body-bronz11",
@@ -3751,7 +3778,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 129
+  "poradi": 130
  },
  {
   "slug": "body-na-zip-tessuti",
@@ -3780,7 +3807,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 130
+  "poradi": 131
  },
  {
   "slug": "halenka-rolak-s-krajkou-tessuti",
@@ -3810,7 +3837,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 131
+  "poradi": 132
  },
  {
   "slug": "halenka-s-krajkou-tessuti",
@@ -3840,7 +3867,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 132
+  "poradi": 133
  },
  {
   "slug": "halenka-s-prustrihem-tessuti",
@@ -3870,7 +3897,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 133
+  "poradi": 134
  },
  {
   "slug": "halenka-s-balonovym-rukavem-tessuti",
@@ -3899,7 +3926,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 134
+  "poradi": 135
  },
  {
   "slug": "halenka-se-sitkou-tessuti",
@@ -3929,7 +3956,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 135
+  "poradi": 136
  },
  {
   "slug": "cepice-scuba-taupe",
@@ -3954,7 +3981,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 136
+  "poradi": 137
  },
  {
   "slug": "cepice-scuba-cervena",
@@ -3979,7 +4006,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 137
+  "poradi": 138
  },
  {
   "slug": "cepice-scuba-bila",
@@ -4004,7 +4031,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 138
+  "poradi": 139
  },
  {
   "slug": "rukavnik-tessuti",
@@ -4032,7 +4059,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 139
+  "poradi": 140
  },
  {
   "slug": "cepice-scuba-cerna",
@@ -4055,7 +4082,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 140
+  "poradi": 141
  },
  {
   "slug": "ksilt-by-iv-logotrend-cerny",
@@ -4077,7 +4104,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 141
+  "poradi": 142
  },
  {
   "slug": "ksilt-by-iv-logotrend-seda",
@@ -4100,7 +4127,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 142
+  "poradi": 143
  },
  {
   "slug": "ksilt-by-iv-logotrend-se-sitkou-cerna",
@@ -4123,7 +4150,7 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 143
+  "poradi": 144
  },
  {
   "slug": "ksilt-by-iv-logotrend-se-sitkou-bila",
@@ -4146,6 +4173,6 @@
   "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 144
+  "poradi": 145
  }
 ]
