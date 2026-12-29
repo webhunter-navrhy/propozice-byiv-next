@@ -2064,7 +2064,10 @@
   "novinka": true,
   "vyprodej": false,
   "vyprodano": false,
-  "poradi": 73
+  "poradi": 73,
+  "barvy": [
+   "mint"
+  ]
  },
  {
   "slug": "vypasovane-sako-z-pruzne-teplakoviny",
