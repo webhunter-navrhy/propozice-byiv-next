@@ -1421,9 +1421,9 @@
   "fotky": [
    "img/uploads/2026-12/tricko-imperial-s-potiskem-zeny-cernobil-s6fidu.webp"
   ],
-  "novinka": true,
+  "novinka": false,
   "vyprodej": false,
-  "vyprodano": false,
+  "vyprodano": true,
   "poradi": 52,
   "barvy": [
    "černá",
