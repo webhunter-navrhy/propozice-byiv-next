@@ -497,7 +497,10 @@
   "puvodni": null,
   "kategorie": "bundy-vesty",
   "rada": null,
-  "velikosti": [],
+  "velikosti": [
+   "S",
+   "M"
+  ],
   "material": "",
   "popis": [
    "VYTEPLENÉ ŠUSŤÁKOVÉ KIMONO autorská látka Burberry s nápisy AMATY. Kimono je vyštíhlené v pase. Vhodné k vrstvení."
@@ -507,7 +510,7 @@
    "img/uploads/2026-12/vyteplene-sustakove-kimono-pxyucr.webp",
    "img/uploads/2026-12/vyteplene-sustakove-kimono-2q9vxh.webp"
   ],
-  "novinka": true,
+  "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
   "poradi": 19,
