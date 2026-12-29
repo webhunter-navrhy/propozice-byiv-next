@@ -599,7 +599,7 @@
   "nazev": "BODYSLIM HALENKA PEPLUM",
   "cena": 2189,
   "puvodni": null,
-  "kategorie": "inspirace",
+  "kategorie": "topy-halenky",
   "rada": null,
   "velikosti": [],
   "material": "",
@@ -614,7 +614,7 @@
    "img/uploads/2026-12/bodyslim-halenka-peplum-bjruoq.webp",
    "img/uploads/2026-12/bodyslim-halenka-peplum-sos8hl.webp"
   ],
-  "novinka": true,
+  "novinka": false,
   "vyprodej": false,
   "vyprodano": false,
   "poradi": 23,
